@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ti"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ሓገዝ — Hagez</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Sans Ethiopic","Abyssinica SIL",Nyala,system-ui,sans-serif;background:#f4f1ec;color:#22201d;display:flex;justify-content:center}
+main{width:100%;max-width:640px;height:100vh;height:100dvh;display:flex;flex-direction:column;background:#fff}
+header{background:#1f5c52;color:#fff;padding:10px 14px;display:flex;gap:8px;align-items:center}
+header h1{font-size:18px;margin:0;flex:1}
+button{font:inherit;border:0;border-radius:8px;padding:8px 12px;cursor:pointer;background:#e7efed;color:#173f39}
+#exit{background:#b3261e;color:#fff}
+#help{background:#fdf0d5;padding:8px 14px;font-size:14px}
+
+#log{flex:1;overflow-y:auto;padding:14px 14px 24px;display:flex;flex-direction:column;gap:10px}
+.msg{white-space:pre-wrap;padding:10px 13px;border-radius:14px;max-width:88%;line-height:1.6;overflow-wrap:anywhere}
+.bot{background:#eef3f1;align-self:flex-start}.me{background:#1f5c52;color:#fff;align-self:flex-end}
+.urgent{background:#fdecea;border:2px solid #b3261e}
+.src{display:block;font-size:12px;margin-top:6px}
+#chips{display:flex;gap:6px;overflow-x:auto;padding:6px 14px;flex-shrink:0}#chips button{white-space:nowrap;font-size:14px}
+form{display:flex;gap:8px;padding:10px 14px;border-top:1px solid #ddd}
+input{flex:1;font:inherit;padding:10px;border:1px solid #bbb;border-radius:8px;min-width:0}
+form button{background:#1f5c52;color:#fff}
+</style></head><body><main>
+<header><h1 id="title"></h1><button id="lang"></button><button id="clear"></button><button id="exit"></button></header>
+<div id="help"></div>
+<div id="log" aria-live="polite"></div>
+<div id="chips"></div>
+<form id="form"><input id="input" autocomplete="off" maxlength="600"><button id="send"></button></form>
+</main><script>
+const T={ti:{title:"ሓገዝ",lang:"English",clear:"ኣጽሪ",exit:"ውጻእ",send:"ስደድ",ph:"ኣብዚ ጽሓፉ…",
+ help:"ህጹጽ፦ ፖሊስ 991 · ኣምቡላንስ 907 · ደገፍ 6244። እዚ ሓበሬታ እዩ፤ ንሓኪም ወይ ጠበቓ ኣይትክእን። ስምኩም ኣይትጽሓፉ።",
+ histnote:"",
+ hello:"ሰላም። ብዛዕባ ስነ-ኣእምሮኣዊ ጥዕናን ሕጋዊ ሓገዝን ሕተቱኒ።",error:"ጸገም ኣጋጢሙ። ህጹጽ እንተኾይኑ 991 ደውሉ።",source:"ምንጪ",
+ chips:["እጭነቕ ኣለኹ","ሰብኣየይ ይወቕዓኒ","ከመይ ጌረ ንፖሊስ የመልክት","ነጻ ጠበቓ ኣበይ ይረክብ","ቆልዓይ ተደፊሩ"]},
+en:{title:"Hagez (Help)",lang:"ትግርኛ",clear:"Clear",exit:"Exit",send:"Send",ph:"Type here…",
+ help:"Urgent: Police 991 · Ambulance 907 · Support 6244. This is information, not a doctor or lawyer. Do not type your name.",
+ histnote:"",
+ hello:"Hello. Ask me about mental health or legal support.",error:"Something went wrong. If urgent, call 991.",source:"Source",
+ chips:["I feel anxious","My husband beats me","How do I report a crime","I need a lawyer","My child was abused"]}};
+let lang="ti";const $=id=>document.getElementById(id);
+function add(text,cls,sources){const d=document.createElement("div");d.className="msg "+cls;d.textContent=text;
+ (sources||[]).filter(s=>s.startsWith("https://")).forEach((s,i)=>{const a=document.createElement("a");a.className="src";a.href=s;a.target="_blank";a.rel="noreferrer";a.textContent=T[lang].source+" "+(i+1);d.append(a)});
+ $("log").append(d);$("log").scrollTop=$("log").scrollHeight}
+function render(){const t=T[lang];document.documentElement.lang=lang;
+ ["title","lang","clear","exit","send","help"].forEach(k=>$(k).textContent=t[k]);$("input").placeholder=t.ph;
+ $("chips").replaceChildren(...t.chips.map(c=>{const b=document.createElement("button");b.type="button";b.textContent=c;b.onclick=()=>send(c);return b}))}
+function reset(){$("log").replaceChildren();add(T[lang].hello,"bot")}
+async function send(m){add(m,"me");try{const r=await fetch("/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:m,lang})});
+ if(!r.ok)throw 0;const d=await r.json();add(d.text,"bot"+(d.urgent?" urgent":""),d.sources)}catch(e){add(T[lang].error,"bot urgent")}}
+$("form").onsubmit=e=>{e.preventDefault();const m=$("input").value.trim();if(m){$("input").value="";send(m)}};
+$("lang").onclick=()=>{lang=lang==="ti"?"en":"ti";render();reset()};
+$("clear").onclick=reset;
+$("exit").onclick=()=>{$("log").replaceChildren();history.replaceState(null,"","https://www.google.com");location.replace("https://www.google.com")};
+render();reset();
+</script></body></html>

@@ -1,0 +1,437 @@
+{
+ "config": {
+  "_comment": "Edit phone numbers and crisis/fallback texts here without touching Python code.",
+  "phones": {
+   "police": "991",
+   "ambulance": "907",
+   "support": "6244",
+   "support_hours_ti": "ንጉሆ 2:00 – 11:30 ድ.ቀ",
+   "support_hours_en": "8:00 AM to 5:30 PM"
+  },
+  "self_harm_phrases_ti": [
+   "ክመውት", "ሞት ይሕሸኒ", "ምሞትኩ", "ነፍሰይ ከጥፍ", "ርእሰይ ክቐትል", "ነፍሰይ ክቐትል",
+   "ህይወተይ ከጥፍ", "ምንባር ኣይደልን", "ክነብር ኣይደልን", "ነፍሰይ ክጎድ", "ርእሰይ ክጎድ"
+  ],
+  "self_harm_phrases_en": [
+   "suicide", "kill myself", "end my life", "want to die", "wish i was dead",
+   "wish i were dead", "better off dead", "hurt myself", "harm myself", "don t want to live",
+   "do not want to live"
+  ],
+  "danger_phrases_ti": [
+   "ክቐትለኒ", "ክቐትሉኒ", "ሕጂ ይወቕዓኒ", "ሕጂ ይሃርመኒ", "ሓደጋ ላይ", "ኣብ ሓደጋ", "ኣድሕኑኒ"
+  ],
+  "danger_phrases_en": [
+   "kill me", "in danger", "hitting me now", "beating me now", "help me now", "has a knife", "has a gun"
+  ],
+  "child_words": [
+   "ቆልዓ", "ህጻን", "ጓለይ", "ወደይ", "my child", "my daughter", "my son"
+  ],
+  "crisis": {
+   "self_harm": {
+    "ti": "ከምዚ ይስምዓኩም ስለዘሎ ኣዝዩ ይስምዓኒ። ደሓን ክትኮኑን ክትነብሩን እደሊ።\nሕጂ፦\n• በይንኹም ኣይትኹኑ፤ ንእትኣምንዎ ሰብ ደውሉ ወይ ኪዱ።\n• ናብ ዝቐረበ ሆስፒታል ወይ ጥዕና ጣብያ ኪዱ።\n• ኣምቡላንስ 907፤ ደገፍ 6244 (ንጉሆ 2:00 – 11:30 ድ.ቀ)።\nሕጂ ንሓደ ሰብ ንገሩ።",
+    "en": "I am very sorry you are feeling this. I want you to be safe and alive.\nRight now:\n• Do not stay alone; call or go to someone you trust.\n• Go to the nearest hospital or health center.\n• Ambulance 907; support 6244 (8:00 AM to 5:30 PM).\nPlease tell one person now."
+   },
+   "danger": {
+    "ti": "ድሕንነትኩም ቀዳምነት እዩ።\n• ዝከኣል እንተኾይኑ ሕጂ ናብ ሰባት ዘለውዎ ውሑስ ቦታ ኪዱ።\n• ፖሊስ 991 ደውሉ፤ ጉድኣት እንተሃልዩ ኣምቡላንስ 907።\n• ጎረቤት ወይ ቤተሰብ ጸውዑ።\nእዚ መተግበሪ ፖሊስ ክጽውዕ ኣይኽእልን እዩ።",
+    "en": "Your safety comes first.\n• If you can, go now to a safe place where there are people.\n• Call police 991; ambulance 907 if injured.\n• Call a neighbour or family member.\nThis app cannot call the police for you."
+   }
+  },
+  "fallback": {
+   "ti": "ይቕሬታ፣ ብደንቢ ኣይተረድኣንን። ብኻልእ ኣገላልጻ ክትነግሩኒ ትኽእሉ ዶ? ንኣብነት፦ ጭንቀት፣ ዓመጽ ኣብ ገዛ፣ ከመይ የመልክት፣ ነጻ ጠበቓ። ህጹጽ እንተኾይኑ 991 ወይ 6244 ደውሉ።",
+   "en": "Sorry, I did not understand. Could you say it another way? For example: worry, violence at home, how to report, free lawyer. If it is urgent, call 991 or 6244."
+  }
+ },
+ "sources": {
+  "code": "https://www.wipo.int/wipolex/edocs/lexdocs/laws/en/et/et011en.pdf",
+  "harambee": "https://www.harambeecollective.org/publications/expanding-safe-access-to-support-for-gender-based-violence-gbv-survivors-in-tigray",
+  "adu": "https://www.rcs.adu.edu.et/RCS/community.php",
+  "unfpa": "https://ethiopia.unfpa.org/en/news/resilience-and-compassion-unyielding-commitment-midwife-serving-survivors-amidst-conflict",
+  "who": "WHO clinical guidance on post-rape care (PEP 72h, emergency contraception 120h)"
+ },
+ "intents": [
+  {
+   "id": "greeting",
+   "examples_ti": [
+    "ሰላም",
+    "ሰላም ዶ",
+    "ከመይ ኣለኻ",
+    "ከመይ ኣለኺ",
+    "ከመይ ሓዲርኩም",
+    "ከመይ ውዒልኩም",
+    "ሃለው"
+   ],
+   "examples_en": [
+    "hello",
+    "hi",
+    "good morning",
+    "hey there",
+    "good evening",
+    "greetings"
+   ],
+   "answer_ti": "ሰላም። ብዛዕባ ስነ-ኣእምሮኣዊ ጥዕናን ንደቂ ኣንስትዮን ቆልዑን ዝምልከት ሕጋዊ ሓገዝን ሓበሬታ ክህብ እኽእል። ስምኩም ምንጋር ኣየድልን። ብምንታይ ክሕግዘኩም?",
+   "answer_en": "Hello. I can give information on mental health and legal support for women and children. You do not need to tell me your name. How can I help?",
+   "source": ""
+  },
+  {
+   "id": "thanks",
+   "examples_ti": [
+    "የቐንየለይ",
+    "የቐንየልና",
+    "ኣመስግነኩም",
+    "ጽቡቕ የቐንየለይ",
+    "ደሓን ኩኑ",
+    "ቻው"
+   ],
+   "examples_en": [
+    "thank you",
+    "thanks a lot",
+    "goodbye",
+    "bye",
+    "ok thanks"
+   ],
+   "answer_ti": "ምንም ኣይኮንን። ሓገዝ ምሕታት ጥንካረ እዩ። ኣብ ዝኾነ ግዜ ተመለሱ።",
+   "answer_en": "You are welcome. Asking for help is a sign of strength. Come back any time.",
+   "source": ""
+  },
+  {
+   "id": "sadness",
+   "examples_ti": [
+    "ሓዘን ይስምዓኒ",
+    "ብጣዕሚ ሓዚነ ኣለኹ",
+    "ልበይ ተሰቢሩ",
+    "ተስፋ ቖሪጸ",
+    "ደስ ዝብለኒ የለን",
+    "ኩሉ ግዜ እበኪ",
+    "ድብርት ኣለኒ",
+    "ጸሊምኒ"
+   ],
+   "examples_en": [
+    "i feel sad all the time",
+    "i am depressed",
+    "i feel hopeless",
+    "i cry every day",
+    "nothing makes me happy",
+    "i feel so low"
+   ],
+   "answer_ti": "ከቢድ ስምዒት ትሓልፉ ከም ዘለኹም ይስምዓኒ። በይንኹም ኣይኮንኩምን።\n• ንእትኣምንዎ ሰብ (ቤተሰብ፣ ዓርኪ፣ ናይ ሃይማኖት ኣቦ ወይ ዓባይ ዓዲ) ተዛረቡ።\n• ሓዘን ልዕሊ ክልተ ሰሙን እንተቐጺሉ ናብ ጥዕና ትካል ኪዱ።\n• 6244 ደውሉ (ንመጥቃዕቲ ጾታ ዝወረዶም፣ ካብ ሰዓት 2:00 ንጉሆ ክሳብ 11:30 ድሕሪ ቀትሪ፣ ነጻ)።\nነፍስኹም ናይ ምጉዳእ ሓሳብ እንተለኩም ሕጂ ንገሩኒ።",
+   "answer_en": "It sounds like you are carrying something very heavy. You are not alone.\n• Talk to someone you trust (family, a friend, a religious father or a respected elder).\n• If the sadness lasts more than two weeks, visit a health facility.\n• Call 6244 (for survivors of gender-based violence, 8:00 AM to 5:30 PM, free).\nIf you are having thoughts of harming yourself, tell me now.",
+   "source": "harambee"
+  },
+  {
+   "id": "anxiety",
+   "examples_ti": [
+    "እጭነቕ ኣለኹ",
+    "ፍርሒ ይስምዓኒ",
+    "ልበይ ብሓይሊ ይሃርም",
+    "ዕረፍቲ የብለይን",
+    "ሓሳብ ይበዝሓኒ",
+    "ኩሉ ግዜ እፈርሕ",
+    "ስግኣት ኣለኒ"
+   ],
+   "examples_en": [
+    "i am anxious",
+    "i worry too much",
+    "i feel scared all the time",
+    "my heart beats fast and i panic",
+    "i cannot calm down",
+    "i am stressed"
+   ],
+   "answer_ti": "ጭንቀትን ፍርሒን ብፍላይ ድሕሪ ከቢድ ፍጻመ ልሙድ እዩ።\nሕጂ ክትፍትንዎ ትኽእሉ፦\n1. ቀስ ኢልኩም ብኣፍንጫ ትንፋስ ውሰዱ (ክሳብ 4 ቁጸሩ)።\n2. ቀስ ኢልኩም ብኣፍ ኣውጽኡ (ክሳብ 6 ቁጸሩ)።\n3. ኣብ ከባቢኹም ትርእይዎም 5 ነገራት ጥቐሱ።\nእንተቐጺሉ ወይ መዓልታዊ ስራሕኩም እንተዓንቒፉ ናብ ጥዕና በዓል ሞያ ኪዱ።",
+   "answer_en": "Worry and fear are common, especially after a frightening event.\nSomething to try now:\n1. Breathe in slowly through your nose (count to 4).\n2. Breathe out slowly through your mouth (count to 6).\n3. Name 5 things you can see around you.\nIf it continues or disrupts daily life, see a health professional.",
+   "source": ""
+  },
+  {
+   "id": "trauma",
+   "examples_ti": [
+    "ዝወረደኒ ነገር ኣይርሳዕን",
+    "ሕማቕ ሕልሚ እሓልም",
+    "እቲ ፍጻመ ይመጸኒ",
+    "ካብ ውግእ ጀሚረ ኣይደቅስን",
+    "ድንጋጸ ኣለኒ",
+    "ይዝከረኒ እሞ ይርዕድ"
+   ],
+   "examples_en": [
+    "i keep remembering what happened",
+    "i have nightmares",
+    "flashbacks of the attack",
+    "i am traumatized",
+    "since the war i cannot forget",
+    "i startle easily"
+   ],
+   "answer_ti": "ድሕሪ ዓመጽ ወይ ውግእ ሕማቕ ትዝታ፣ ሕልምን ድንጋጸን ምህላው ሰብ ዘጋጥሞ መልሲ እዩ፤ ድኻም ወይ ነውሪ ኣይኮነን።\n• ዝከኣል እንተኾይኑ መዓልታዊ ልምድኹም ቀጽሉ።\n• ንምዝራብ ኣይትገደዱ፤ ድሉው ምስ ትኾኑ ትዛረቡ።\n• ስልጠና ዘለዎ ኣማኻሪ ክሕግዝ ይኽእል እዩ፦ ናብ ጥዕና ትካል ወይ 6244።",
+   "answer_en": "Bad memories, nightmares and being easily startled are human responses to violence or war, not weakness or shame.\n• Keep your daily routine if you can.\n• You are not forced to talk; share when you are ready.\n• A trained counsellor can help: go to a health facility or call 6244.",
+   "source": "harambee"
+  },
+  {
+   "id": "sleep",
+   "examples_ti": [
+    "ድቃስ ኣበየኒ",
+    "ለይቲ ኣይድቅስን",
+    "ድቃስ የብለይን",
+    "ሌሊት ይነቅሕ"
+   ],
+   "examples_en": [
+    "i cannot sleep",
+    "insomnia",
+    "i wake up at night",
+    "trouble sleeping"
+   ],
+   "answer_ti": "ንድቃስ ዝሕግዙ፦\n• ኩሉ መዓልቲ ኣብ ተመሳሳሊ ሰዓት ደቅሱን ተንስኡን።\n• ምሸት ቡንን ሻሂን ኣይትስተዩ።\n• ቅድሚ ድቃስ ሞባይል ኣርሕቑ።\nንልዕሊ ክልተ ሰሙን እንተቐጺሉ ናብ ጥዕና ትካል ኪዱ።",
+   "answer_en": "To help with sleep:\n• Go to bed and get up at the same time each day.\n• Avoid coffee and tea in the evening.\n• Put the phone away before sleeping.\nIf it lasts more than two weeks, visit a health facility.",
+   "source": ""
+  },
+  {
+   "id": "stigma_shame",
+   "examples_ti": [
+    "ሓፊረ",
+    "ሰብ ክሰምዕ ይፈርሕ",
+    "ናተይ ጌጋ እዩ",
+    "ቤተሰበይ ይነጽጉኒ",
+    "ሕብረተሰብ እንታይ ይብለኒ",
+    "ነውሪ ይስምዓኒ"
+   ],
+   "examples_en": [
+    "i feel ashamed",
+    "it was my fault",
+    "people will blame me",
+    "my family will reject me",
+    "i am afraid of what neighbours say"
+   ],
+   "answer_ti": "እቲ ዝወረደኩም ዓመጽ ናትኩም ጌጋ ኣይኮነን። ሓላፍነት ናይቲ ዝፈጸመ ጥራይ እዩ።\nንመን ከም እትነግሩ ንስኹም ትውስኑ። ጥዕናን ሕጋዊን ኣገልግሎት ሚስጥርኩም ክሕልው ኣለዎ፤ ብዛዕባ ሚስጥር ቅድሚ ምዝራብኩም ክትሓቱ ትኽእሉ።",
+   "answer_en": "The violence done to you is not your fault. Responsibility lies only with the person who did it.\nYou decide whom to tell. Health and legal services should protect your privacy, and you can ask about confidentiality before you speak.",
+   "source": ""
+  },
+  {
+   "id": "domestic_violence",
+   "examples_ti": [
+    "ሰብኣየይ ይወቕዓኒ",
+    "በዓል ቤተይ ይሃርመኒ",
+    "ኣብ ገዛ ዓመጽ ይወርደኒ",
+    "ዓርከይ ይወቕዓኒ",
+    "ናይ ቤት ዓመጽ ሕጊ",
+    "ባዕለቤተይ ጉድኣት የብጽሓለይ"
+   ],
+   "examples_en": [
+    "my husband beats me",
+    "my partner hits me",
+    "domestic violence law",
+    "violence at home",
+    "my boyfriend attacks me"
+   ],
+   "answer_ti": "ሰብኣይ ወይ መጻምድቲ ምውቃዕ ብሕጊ ኢትዮጵያ ገበን እዩ (ሕጊ ገበን ዓንቀጽ 564)።\nክትገብርዎ ትኽእሉ፦\n1. ሓደጋ እንተሃልዩ ናብ ውሑስ ቦታ ኪዱ፤ ፖሊስ 991።\n2. ጉድኣት እንተሃልዩ ናብ ጥዕና ትካል ኪዱ እሞ ወረቐት ሕክምና ሓዙ።\n3. ናብ ፖሊስ ወይ ናይ ደቂ ኣንስትዮ ጉዳይ ቤት ጽሕፈት ኣመልክቱ።\n4. ነጻ ሕጋዊ ምኽሪ፦ ዩኒቨርሲቲ ዓዲግራት።",
+   "answer_en": "Beating a wife or partner is a crime under Ethiopian law (Criminal Code Article 564).\nWhat you can do:\n1. If you are in danger, go to a safe place; police 991.\n2. If injured, go to a health facility and keep the medical record.\n3. Report to the police or the women's affairs office.\n4. Free legal advice: Adigrat University.",
+   "source": "code,adu"
+  },
+  {
+   "id": "rape_medical",
+   "examples_ti": [
+    "ተደፊረ",
+    "ብግዲ ጾታዊ ርክብ ፈጺሞምለይ",
+    "ዓመጽ ጾታ ወሪዱኒ",
+    "ድሕሪ ምድፋር እንታይ ይገብር",
+    "ተገዲደ",
+    "ሓደ ሰብ ደፊሩኒ"
+   ],
+   "examples_en": [
+    "i was raped",
+    "someone raped me",
+    "i was sexually assaulted",
+    "what to do after rape",
+    "someone forced me to have sex"
+   ],
+   "answer_ti": "ብዛዕባ ዝወረደኩም ኣዝዩ ይስምዓኒ። ናትኩም ጌጋ ኣይኮነን።\nብቕልጡፍ ናብ ጥዕና ትካል ወይ ሓደ መኣዝን ኣገልግሎት (One-Stop Center) ኪዱ፦\n• ኣብ ውሽጢ 72 ሰዓት፦ ካብ HIV ዝከላኸል መድሓኒት\n• ኣብ ውሽጢ 120 ሰዓት፦ ካብ ጥንሲ ዝከላኸል መድሓኒት\n• ግዜ እንተሓለፈ እውን ኪዱ፤ ሓገዝ ኣሎ።\nከቢድ እንተኾነ እውን ንመርትዖ፦ እንተከኢልኩም ቅድሚ ምኻድ ኣይትተሓጸቡ፣ ክዳንኩም ኣብ ወረቐት ኣቐምጡ።\nደገፍ፦ 6244።",
+   "answer_en": "I am very sorry this happened to you. It is not your fault.\nGo quickly to a health facility or a One-Stop Center:\n• Within 72 hours: medicine to prevent HIV\n• Within 120 hours: medicine to prevent pregnancy\n• Even if more time has passed, still go; help is available.\nFor evidence, hard as it is: if you can, do not wash before going, and keep the clothes in a paper bag.\nSupport: 6244.",
+   "source": "who,harambee"
+  },
+  {
+   "id": "rape_law",
+   "examples_ti": [
+    "ምድፋር ብሕጊ እንታይ መቕጻዕቲ ኣለዎ",
+    "ሕጊ ብዛዕባ ምድፋር",
+    "ዝደፈረ ሰብ ይእሰር ዶ",
+    "ዓንቀጽ 620",
+    "ክሲ ምድፋር"
+   ],
+   "examples_en": [
+    "what is the punishment for rape",
+    "rape law in ethiopia",
+    "article 620",
+    "can the rapist be jailed"
+   ],
+   "answer_ti": "ብሕጊ ገበን ኢትዮጵያ ዓንቀጽ 620 ምድፋር ካብ 5 ክሳብ 15 ዓመት ጽኑዕ እስራት የቕጽዕ። ኣብ ገለ ኩነታት (ንኣብነት ግዳይ 13–18 ዓመት፣ ብጉጅለ) ክሳብ 20 ዓመት፤ ከቢድ ጉድኣት ወይ ሞት እንተኸተለ ዕድመ ልክዕ።\nምኽሪ፦ ጠበቓ ወይ ነጻ ሕጋዊ ሓገዝ ዩኒቨርሲቲ ዓዲግራት ሕተቱ።",
+   "answer_en": "Under Article 620 of the Criminal Code, rape carries 5 to 15 years of rigorous imprisonment. In some cases (for example a victim aged 13–18, or group rape) up to 20 years; grave injury or death can bring life imprisonment.\nAsk a lawyer or Adigrat University free legal aid for advice.",
+   "source": "code,adu"
+  },
+  {
+   "id": "marital_rape",
+   "examples_ti": [
+    "ሰብኣየይ ብግዲ ይድቅሰኒ",
+    "ኣብ ሓዳር ዝግበር ምግዳድ",
+    "በዓል ቤተይ ከይደለኹ ይግድደኒ"
+   ],
+   "examples_en": [
+    "my husband forces me to have sex",
+    "marital rape",
+    "forced sex in marriage"
+   ],
+   "answer_ti": "ከይደለኹም ምግዳድ ጉድኣት እዩ፤ ደገፍ ይግበኣኩም።\nኣፍልጦ፦ ዓንቀጽ 620 ንምድፋር ካብ ሓዳር ወጻኢ ጥራይ ይገልጽ፤ ኣብ ሓዳር ዝግበር በቲ ዓንቀጽ ኣይሽፈንን። ኮይኑ ግና ኣብ ሓዳር ዝግበር መጥቃዕቲን ምፍርራሕን ገበን እዩ (ዓንቀጽ 564፣ 580)። ኩነታትኩም ንጠበቓ ንገሩ። ጥዕናዊ ኣገልግሎትን 6244ን ንዓኹም እውን እዩ።",
+   "answer_en": "Being forced against your will is harm, and you deserve support.\nBe aware: Article 620 defines rape only outside marriage, so forced sex within marriage is not covered by that article. Physical violence and threats within marriage are still crimes (Articles 564, 580). Discuss your case with a lawyer. Health services and 6244 are for you too.",
+   "source": "code"
+  },
+  {
+   "id": "child_abuse",
+   "examples_ti": [
+    "ቆልዓይ ተደፊሩ",
+    "ጓለይ ጾታዊ ዓመጽ ወሪድዋ",
+    "ሓደ ቆልዓ ይጉዳእ ኣሎ",
+    "ንውላደይ ኣጥቂዖምዎ",
+    "ዓመጽ ኣብ ልዕሊ ህጻናት",
+    "ንቆልዓ ምድፋር ሕጊ"
+   ],
+   "examples_en": [
+    "my child was abused",
+    "my daughter was sexually abused",
+    "a child is being hurt",
+    "child abuse law",
+    "sex with a minor law"
+   ],
+   "answer_ti": "ንቆልዓ፦ ከም ዝኣመንኩምዎ ንገርዎ፣ ናትካ ጌጋ ኣይኮነን በልዎ፣ ደጋጊምኩም ኣይትመርምርዎ።\nብቕልጡፍ ናብ ጥዕና ትካል ውሰድዎን ንፖሊስ (991) ኣመልክቱን። እቲ ዝተጠርጠረ ሰብ ናብቲ ቆልዓ ኣይቅረብ።\nሕጊ፦ ምስ 13–18 ዓመት ቆልዓ ጾታዊ ርክብ ካብ 3–15 ዓመት (ዓንቀጽ 626)፤ ትሕቲ 13 ዓመት ካብ 13–25 ዓመት (ዓንቀጽ 627) የቕጽዕ።",
+   "answer_en": "For the child: show that you believe them, say it is not their fault, and do not question them again and again.\nTake the child to a health facility quickly and report to police (991). Keep the suspect away from the child.\nLaw: sexual intercourse with a child aged 13–18 carries 3–15 years (Article 626); under 13, 13–25 years (Article 627).",
+   "source": "code"
+  },
+  {
+   "id": "child_self",
+   "examples_ti": [
+    "ኣነ ቆልዓ እየ ሓደ ሰብ ይጎድኣኒ",
+    "መምህረይ ይትንክፈኒ",
+    "ኣኮይ ዘይደልዮ ይገብረኒ",
+    "ኣብ ገዛ ይወቕዑኒ ቆልዓ እየ"
+   ],
+   "examples_en": [
+    "i am a child and someone hurts me",
+    "my teacher touches me",
+    "my uncle does things i do not like",
+    "i am a kid and they beat me"
+   ],
+   "answer_ti": "ምንጋርካ ጽቡቕ ጌርካ። ናትካ/ናትኪ ጌጋ ኣይኮነን።\nንእትኣምኖ/ኒ ዓቢ ሰብ (ኣደ፣ ኣቦ፣ መምህር፣ ናይ ጥዕና ሰራሕተኛ) ሎሚ ንገር/ሪ። እቲ ቀዳማይ እንተዘይኣመነ ንካልእ ንገር/ሪ።\nሕጂ ሓደጋ እንተሃልዩ ናብ ካልኦት ሰባት ኪድ/ዲ፣ 991 ደውል/ሊ።",
+   "answer_en": "You did well to tell. It is not your fault.\nTell an adult you trust today (mother, father, teacher, health worker). If the first one does not believe you, tell another.\nIf you are in danger now, go where other people are and call 991.",
+   "source": ""
+  },
+  {
+   "id": "reporting",
+   "examples_ti": [
+    "ከመይ ጌረ ንፖሊስ የመልክት",
+    "ክሲ ከመይ ይምስረት",
+    "ገበን ናበይ ይሕበር",
+    "መርትዖ እንታይ የድልየኒ",
+    "ቤት ፍርዲ ከመይ እኸይድ"
+   ],
+   "examples_en": [
+    "how do i report a crime",
+    "how to file a case",
+    "where do i report",
+    "what evidence do i need",
+    "how to go to court"
+   ],
+   "answer_ti": "ገበን ንምሕባር፦\n1. ናብ ዝቐረበ ፖሊስ ጣብያ ኪዱ (እትኣምንዎ ሰብ ምሳኹም ውሰዱ)።\n2. ዕለት፣ ሰዓት፣ ቦታን ዝኾነን ጽሓፉ።\n3. ወረቐት ሕክምና፣ ስእሊ፣ መልእኽቲ፣ ስም መሰኻኽር ሓዙ።\n4. ናይ ክሲ ቁጽሪ ሕተቱን ሓዙን።\n5. ጠበቓ፣ ዓቃቢ ሕጊ ወይ ነጻ ሕጋዊ ሓገዝ ሕተቱ። ንገለ ገበናት ናይ ግዜ ገደብ ስለዘሎ ኣይትደንጉዩ።",
+   "answer_en": "To report a crime:\n1. Go to the nearest police station (take someone you trust).\n2. Write down the date, time, place and what happened.\n3. Keep medical records, photos, messages and names of witnesses.\n4. Ask for and keep the case number.\n5. Consult a lawyer, the prosecutor or free legal aid. Some cases have time limits, so do not delay.",
+   "source": ""
+  },
+  {
+   "id": "legal_aid",
+   "examples_ti": [
+    "ነጻ ጠበቓ ኣበይ ይረክብ",
+    "ሕጋዊ ሓገዝ እደሊ",
+    "ንጠበቓ ዝኸፍሎ ገንዘብ የብለይን",
+    "ሕጋዊ ምኽሪ"
+   ],
+   "examples_en": [
+    "i need a lawyer",
+    "free legal aid",
+    "i cannot pay a lawyer",
+    "legal advice"
+   ],
+   "answer_ti": "ዩኒቨርሲቲ ዓዲግራት ነጻ ሕጋዊ ሓገዝን ናይ ስነ-ኣእምሮን ማሕበራዊን ደገፍን ይህብ እዩ። ናብ ቤት ትምህርቲ ሕጊ ኪዱ ወይ ሕተቱ።\nከምኡውን ናብ ፍትሒ ቤት ጽሕፈት ወይ ናይ ደቂ ኣንስትዮ ጉዳይ ቤት ጽሕፈት ክትኸዱ ትኽእሉ።",
+   "answer_en": "Adigrat University offers free legal aid and free mental health and psychosocial support. Visit or ask at the School of Law.\nYou can also go to the justice office or the women's affairs office.",
+   "source": "adu"
+  },
+  {
+   "id": "forced_marriage",
+   "examples_ti": [
+    "ብግዲ ከመርዕውኒ እዮም",
+    "ትሕቲ ዕድመ ሓዳር",
+    "ጠሊፎሙኒ",
+    "ንጓለይ ከምርዕዉዋ እዮም",
+    "ምጥላፍ ሕጊ"
+   ],
+   "examples_en": [
+    "they are forcing me to marry",
+    "child marriage",
+    "i was abducted",
+    "early marriage law",
+    "forced marriage"
+   ],
+   "answer_ti": "ሓዳር ብናጻ ፍቓድ ክኸውን ኣለዎ፤ ዝቕበል ዕድመ 18 እዩ።\nብሕጊ ገበን፦ ንምርዓው ምጥላፍ ካብ 3–10 ዓመት (ዓንቀጽ 587)፤ ትሕቲ ዕድመ ምርዓው ክሳብ 7 ዓመት (ዓንቀጽ 648) የቕጽዕ።\nንፖሊስ፣ ንናይ ደቂ ኣንስትዮ ጉዳይ ቤት ጽሕፈት ወይ ንመምህር ብቕልጡፍ ንገሩ።",
+   "answer_en": "Marriage must be by free consent, and the legal age is 18.\nUnder the Criminal Code, abduction for marriage carries 3–10 years (Article 587); marrying an underage child carries up to 7 years (Article 648).\nTell the police, the women's affairs office or a teacher quickly.",
+   "source": "code"
+  },
+  {
+   "id": "safe_shelter",
+   "examples_ti": [
+    "ዝኸዶ የብለይን",
+    "መዕቆቢ እደሊ",
+    "ውሑስ ገዛ ኣበይ ኣሎ",
+    "ካብ ገዛ ክወጽእ እደሊ",
+    "ሓደ መኣዝን ኣገልግሎት"
+   ],
+   "examples_en": [
+    "i have nowhere to go",
+    "i need a shelter",
+    "is there a safe house",
+    "i want to leave home safely",
+    "one stop center"
+   ],
+   "answer_ti": "ኣብ ዓዲግራት ንግዳያት ዓመጽ መዕቆቢ ገዛን ሓደ መኣዝን ኣገልግሎትን ከም ዝነበሩ ተጸብጺቡ። ሕጂ ይሰርሑ እንተኾይኖም ንምርግጋጽ 6244 ደውሉ ወይ ናብ ሆስፒታልን ናይ ደቂ ኣንስትዮ ጉዳይን ሕተቱ።\nንምውጻእ እንተሓሲብኩም፦ መንነት ወረቐት፣ መድሓኒት፣ ቁሩብ ገንዘብ ኣዳልዉ፤ ንእትኣምንዎ ሰብ ንገሩ።",
+   "answer_en": "A safe house and a One-Stop Center have been reported in Adigrat. To check they are operating now, call 6244 or ask at the hospital or women's affairs office.\nIf you plan to leave: prepare ID, medicines and some money, and tell someone you trust.",
+   "source": "unfpa,harambee"
+  },
+  {
+   "id": "supporting_other",
+   "examples_ti": [
+    "ዓርከይ ዓመጽ ወሪድዋ ከመይ ክሕግዛ",
+    "ንሓፍተይ ክሕግዝ እደሊ",
+    "ንዝተጎድአ ሰብ ከመይ ይድግፍ"
+   ],
+   "examples_en": [
+    "how can i help my friend",
+    "my sister was attacked how to support her",
+    "supporting a survivor"
+   ],
+   "answer_ti": "ክትሕግዙ፦\n• ብዘይ ፍርዲ ስምዕዋ፤ እኣምነኪ እየ፣ ናትኪ ጌጋ ኣይኮነን በልዋ።\n• ክትዛረብ ኣይትግደድዋ።\n• ዝምልከታ ውሳነ ባዕላ ትውስን።\n• ናብ ጥዕና፣ ሕጋዊ ኣገልግሎት ወይ 6244 ንምኻድ ምሳኣ ኪዱ።\n• ሚስጥራ ሓልዉ።",
+   "answer_en": "How to help:\n• Listen without judging; say I believe you, it is not your fault.\n• Do not force her to talk.\n• Let her make her own decisions.\n• Offer to go with her to health or legal services, or to call 6244.\n• Keep her confidence.",
+   "source": ""
+  },
+  {
+   "id": "unknown",
+   "examples_ti": [
+    "ናይ ዕዳጋ ዋጋ",
+    "ሎሚ ኩነታት ኣየር ከመይ ኣሎ",
+    "ኩዕሶ እግሪ መን ኣሸኒፉ",
+    "ደርፊ ንገረኒ",
+    "ፈተና ትምህርቲ መዓስ እዩ",
+    "መኪና ክገዝእ"
+   ],
+   "examples_en": [
+    "what is the price of",
+    "how is the weather today",
+    "who won the football match",
+    "tell me a joke",
+    "when is the exam",
+    "how to cook food"
+   ],
+   "answer_ti": "",
+   "answer_en": "",
+   "source": ""
+  }
+ ]
+}
