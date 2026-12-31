@@ -19,10 +19,23 @@ def normalize(text):
     text = re.sub(r"[^\w\s]|[፠-፨_]", " ", text)
     return " ".join(text.split())
 
+# Generic question/filler words carry no topic signal. Removing them stops
+# messages like "what should I do" from being pulled toward whichever intent
+# happens to contain those words in its examples.
+STOP_WORDS = {
+    # Tigrigna question/filler words
+    "እንታይ", "ከመይ", "ክገብር", "ይገብር", "ጌረ", "ክብል", "ይብል", "እዩ", "እያ", "ዶ", "ኣበይ", "ኣሎ", "ዝኾነ",
+    # English question/filler words
+    "what", "how", "do", "does", "did", "is", "are", "the", "a", "an", "to", "i", "me", "my",
+    "can", "should", "would", "please", "tell", "about",
+}
+
 def features(text):
     """Words plus character 2-4 grams (copes with Tigrigna prefixes and suffixes)."""
     feats = []
     for word in normalize(text).split():
+        if word in STOP_WORDS:
+            continue
         feats.append("w:" + word)
         padded = f" {word} "
         for n in (2, 3, 4):
