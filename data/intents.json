@@ -26,6 +26,16 @@
   "child_words": [
    "ቆልዓ", "ህጻን", "ጓለይ", "ወደይ", "my child", "my daughter", "my son"
   ],
+  "crime_rules": [
+   {"words": ["ደፊሩ", "ደፊሮ", "ተደፊ", "raped"], "topics": ["rape_medical", "child_abuse"]},
+   {"words": ["ወቒዑ", "ወቒዖ", "ይወቕዕ", "ይወቅዕ", "ሃሪሙ", "ይሃርመ", "ኣጥቂዑ", "ተደቒቐ", "ደቂነ", "hit me", "hits me", "beat me", "beats me", "attacked"], "topics": ["domestic_violence", "physical_assault"]},
+   {"words": ["ኣፈራሪሑ", "ይዓወጠኒ", "threaten", "threatened"], "topics": ["threats", "domestic_violence"]},
+   {"words": ["ሰሪቑ", "ሰርሐኒ", "ተሳቐዐ", "stole", "robbed"], "topics": ["theft_robbery"]}
+  ],
+  "family_words": [
+   "ሰብኣይ", "ሰብኣየይ", "በዓል ቤት", "በዓል ቤተይ", "ዓርከይ", "ባዕለ", "ሓዳር", "ኣብ ገዛ",
+   "husband", "wife", "partner", "spouse", "marriage"
+  ],
   "crisis": {
    "self_harm": {
     "ti": "ከምዚ ይስምዓኩም ስለዘሎ ኣዝዩ ይስምዓኒ። ደሓን ክትኮኑን ክትነብሩን እደሊ።\nሕጂ፦\n• በይንኹም ኣይትኹኑ፤ ንእትኣምንዎ ሰብ ደውሉ ወይ ኪዱ።\n• ናብ ዝቐረበ ሆስፒታል ወይ ጥዕና ጣብያ ኪዱ።\n• ኣምቡላንስ 907፤ ደገፍ 6244 (ንጉሆ 2:00 – 11:30 ድ.ቀ)።\nሕጂ ንሓደ ሰብ ንገሩ።",
@@ -216,7 +226,10 @@
     "እናይ ደልዩኒ እዩ",
     "እናይ ይሕሙመኒ እዩ",
     "ሰብኣየይ ኣይተዓስበኒን",
-    "በዓል ቤተይ ይጸቕጠኒ"
+    "በዓል ቤተይ ይሃርመኒ",
+    "ሰብኣየይ ወቒዑኒ",
+    "በዓል ቤተይ ወቒዑኒ",
+    "ሰብኣየይ ተደቒቐኒ"
    ],
    "examples_en": [
     "my husband beats me",
@@ -418,6 +431,124 @@
    ],
    "answer_ti": "ክትሕግዙ፦\n• ብዘይ ፍርዲ ስምዕዋ፤ እኣምነኪ እየ፣ ናትኪ ጌጋ ኣይኮነን በልዋ።\n• ክትዛረብ ኣይትግደድዋ።\n• ዝምልከታ ውሳነ ባዕላ ትውስን።\n• ናብ ጥዕና፣ ሕጋዊ ኣገልግሎት ወይ 6244 ንምኻድ ምሳኣ ኪዱ።\n• ሚስጥራ ሓልዉ።",
    "answer_en": "How to help:\n• Listen without judging; say I believe you, it is not your fault.\n• Do not force her to talk.\n• Let her make her own decisions.\n• Offer to go with her to health or legal services, or to call 6244.\n• Keep her confidence.",
+   "source": ""
+  },
+  {
+   "id": "physical_assault",
+   "examples_ti": [
+    "ወቒዑኒ",
+    "ደቂነኒ",
+    "ሓደ ሰብ ኣብ ጎደና መታኒ",
+    "ተደቒቐ እየ",
+    "ኣጥቂዖምኒ"
+   ],
+   "examples_en": [
+    "i was beaten by strangers",
+    "someone attacked me at night",
+    "i was hit on the street",
+    "assault by a neighbour",
+    "a man beat me outside",
+    "he beat me",
+    "they beat me in the street"
+   ],
+   "answer_ti": "ጉድኣት ምስዝሃለኩም ደሓን ኮኑ።\n• ጉድኣት እንተሃልዩ ብቕልጡፍ ናብ ጥዕና ትካል ኪዱ፤ ወረቐት ሕክምና ሓዙ።\n• ንፖሊስ (991) ኣመልክቱ፤ ቀዳማይ ቀጺሉ ዝኾነ ጽሓፉ፣ ዝረአዩ መሰኻኽር ስም ጸሓፉ።\n• ነጻ ሕጋዊ ምኽሪ፦ ዩኒቨርሲቲ ዓዲግራት።\nንሓደጋ እንተሃልዩ ንሓደ ሰብ ንገሩ፤ ብቕልጡፍ ደገፍ ንሕተቱ 6244።",
+   "answer_en": "I am sorry this happened to you.\n• If you are injured, go quickly to a health facility and keep the medical record.\n• Report to the police (991); write down what happened and the names of any witnesses.\n• Free legal advice: Adigrat University.\nIf you are still in danger, tell someone now and call 6244 for support.",
+   "source": ""
+  },
+  {
+   "id": "threats",
+   "examples_ti": [
+    "ኣፈራሪሑኒ",
+    "ይዓወጠኒ እዩ",
+    "ብኣፈራሪሕ ይነግረኒ ኣሎ",
+    "ክጥፍአኒ ዛሪ እዩ በለኒ"
+   ],
+   "examples_en": [
+    "he threatens me",
+    "they threatened to hurt my family",
+    "someone is threatening me",
+    "i keep receiving threats",
+    "threats and intimidation law"
+   ],
+   "answer_ti": "ምኽትልን ምስዓርን ብሕጊ ገበን እዩ።\n• ብዝኾነ ግዜ እቲ ዝተዓወጠኹም ነገር ጸሓፉ (መዓልቲ፣ ሰዓት፣ ቃላት፣ ካብ ዝሓለፈ ሰብ ስም)፤ መልእኽቲ እንተሃልዩ ሓዙ።\n• ንሓደ ዝእትእንዎ ሰብ ንገሩ።\n• ኣብ ገዛ ብዛዕባ እንተዝሓልዩ ንፖሊስ (991) ኣመልክቱ።\n• ንጠበቓ ሕተቱ፦ ነጻ ሕጋዊ ሓገዝ ዩኒቨርሲቲ ዓዲግራት።",
+   "answer_en": "Threatening and intimidating someone is a crime.\n• Write down each time you are threatened (date, time, words, who said it); keep any messages.\n• Tell a person you trust.\n• If the threats continue at home, report to the police (991).\n• Ask a lawyer: Adigrat University offers free legal aid.",
+   "source": ""
+  },
+  {
+   "id": "theft_robbery",
+   "examples_ti": [
+    "ሰሪሮምኒ",
+    "ሰርሐኒ እዮም",
+    "ተሳቐዐኒ",
+    "ኣብ ጎደና ደቂኑኒ",
+    "ንቤትና ሰሪቖም"
+   ],
+   "examples_en": [
+    "i was robbed on the street",
+    "someone stole my phone",
+    "they broke into our house",
+    "robbery report",
+    "theft at home"
+   ],
+   "answer_ti": "ብዛዕባ ዝወረደኹም ይስምዓኒ።\n1. ሓደጋ እንተሃልዩ ኣብ ስጉምጓም ኮኑ፤ ፖሊስ 991።\n2. እቲ ዝጠፍኣ ነገር ብዝግባር ጸሓፉ (ንኣብነት ስልኪ፣ ኣቃውማ)።\n3. ቀረባ ብቐረባ ግዜ ናብ ዝቐረበ ፖሊስ ጣብያ ኪዱ፤ ቁጽሪ ክሲ ሕተቱን ሓዙን።\n4. ጠበቓ ነጻ እንተዘይኮይኑ ንዩኒቨርሲቲ ዓዲግራት ነጻ ሕጋዊ ሓገዝ ሕተቱ።",
+   "answer_en": "I am sorry this happened to you.\n1. If you are in danger, stay safe first; police 991.\n2. Write down exactly what was lost (for example phone, money) and when.\n3. Go to the nearest police station soon; ask for and keep the case number.\n4. If you cannot afford a lawyer, ask Adigrat University for free legal aid.",
+   "source": ""
+  },
+  {
+   "id": "sexual_harassment",
+   "examples_ti": [
+    "ኣብ ስራሕ ይሰቓዕረኒ ኣሎ",
+    "ዝሕማቕ ቃላት ይብለኒ ኣሎ",
+    "ኣብ ቤት ትምህርቲ ይንከለኒ ኣሎ",
+    "ሰብ ስራሕ ብጾታ ይሳዕረኒ ኣሎ"
+   ],
+   "examples_en": [
+    "i am being harassed at work",
+    "my boss makes unwanted comments",
+    "sexual harassment law",
+    "a coworker keeps touching me",
+    "harassment at school"
+   ],
+   "answer_ti": "ዝኾነ ሰብ ብሕጊ ኣይትግበርሲ ግዳይ ክኸውን ኣይክእልን፤ ንሕይወትኩም ምስራሕ ብሕጊ ዝተኸልከለ እዩ።\n1. እቲ ዝኾነ ኮይኑ ሕጂ፧ ብዝኾነ መገዲ ጸሓፉ (መዓልቲ፣ ቃላት፣ ዝርከባ መልእኽቲ)።\n2. ንሹማዓሚር ስራሕኩም ወይ ንመምህር ሕተቱ፤ ኣይተረድእን እንተበሃለ ንናይ ደቂ ኣንስትዮ ጉዳይ ቤት ጽሕፈት ኣመልክቱ።\n3. እቲ ዝሰቓዕረኩም ሰብ ንዕቡኩም ኣይትጽሕፉን ብውልቑ ምስ ዝርከብ ኮነ ምስ ንሓደ ሰብ ኪኸውን ኣይትግበሩን።\n4. ደገፍ ንሕተቱ፦ 6244፤ ነጻ ሕጋዊ ሓገዝ ዩኒቨርሲቲ ዓዲግራት።",
+   "answer_en": "No one is allowed to make you a target of sexual talk or touching; it is forbidden by law.\n1. Write down every incident now (date, words, any saved messages).\n2. Tell your supervisor, teacher, or the women's affairs office if nothing changes.\n3. Do not stay alone with the person who harasses you.\n4. Support: call 6244; free legal aid is available at Adigrat University.",
+   "source": ""
+  },
+  {
+   "id": "human_trafficking",
+   "examples_ti": [
+    "ንወጻእ ዓለም ክሳብኡ እዮም ዘብዝዑኒ",
+    "ፓስፖርተይ ወሲዶምኒ ኣሎ",
+    "ብግዲ ክሰርሑ ኣለዎም",
+    "ንስኻትኩም ኣብ ወጻእ ዓለም ክሸጡኩም እዮም"
+   ],
+   "examples_en": [
+    "they took my passport to send me abroad",
+    "i am being forced to work abroad",
+    "someone promised me a job abroad and took my documents",
+    "human trafficking",
+    "forced labour abroad"
+   ],
+   "answer_ti": "ነገር ብዘይ ሕጋዊ ውዕዊ ሰዓብቲ ሰባት ኣብ ወጻእ ዓለም ምስጉም ገበን እዩ፤ ነጻ ኮንኩም ንዓኹም እዩ።\n1. ተረፊሕ ተዛረብቲ ሰባት ኣይትእለዩን፤ ኣርእሲ ኣይትኹኑ።\n2. መንቐላኻታትኹምን ፓስፖርትኹምን ንዓኻትኩም ኣይህቡን፤ ኣብ ኢድኹም ጸንዑዎ።\n3. ነጻ ኮነኩም ምስካትኩም ሓልዎ፤ ንሓደ ዝእትእንዎ ሰብን ንፖሊስ (991)ን ንገሩ።\n4. ንሓደ ስዒቡ ተዛረቡ፤ ኣብ ዝቐረበ ወይ ቤት ጽሕፈት ደቂ ኣንስትዮ ሕተቱ።",
+   "answer_en": "Moving or selling people abroad through lies or force is a crime; you have the right to be free.\n1. Do not be ashamed; this is not your fault.\n2. Never hand your passport or documents to the recruiters; keep them yourself.\n3. Tell someone you trust and the police (991) as soon as you are free.\n4. Seek help from a trusted person, a nearby health facility, or the women's affairs office.",
+   "source": ""
+  },
+  {
+   "id": "female_genital_mutilation",
+   "examples_ti": [
+    "ንጓለይ ልምድ እዮም ዘቕርፉዋ",
+    "ልምድ ሕጊ",
+    "ንወላዲተይ ልምድ ክገብሩዋ ኢሎም",
+    "ልምድ ጉድኣት እዩ ዶ"
+   ],
+   "examples_en": [
+    "they want to cut my daughter",
+    "female genital mutilation law",
+    "is fgm illegal",
+    "circumcision of girls",
+    "cutting ceremony for my child"
+   ],
+   "answer_ti": "ልምድ ጓልቲ ብሕጊ ገበን ኢትዮጵያ ተኸልኪሉ እዩ፤ ጉድኣትን ሕማቕታትን እዩ ዚስዕብ።\n1. ነዚ ዝቕርፍ ነገር ንሕክምና ኣይትጥቀሙ፤ ንደሕንነት ጓልኩም ኣይተረድእን።\n2. ንናይ ጥዕና ሓደጋታት ልምድ (ሕማቕ ሕክምና፣ ደም ምፈላል፣ ሕማቕ ውልቀ ጾታ) ንሓኪም ሕተቱ።\n3. ሕጂ ንውላደይ ንምክልኻል ምስ ተረድእኩም፦ ንሹማዓሚር ጥዕና፣ ንፖሊስ (991)፣ ወይ ንቤት ጽሕፈት ደቂ ኣንስትዮ ጉዳይ ኣመልክቱ።\n4. ነጻ ሕጋዊ ምኽሪ፦ ዩኒቨርሲቲ ዓዲግራት።",
+   "answer_en": "Female genital cutting is forbidden by Ethiopian law and causes lasting harm.\n1. Do not agree to the cutting; your daughter's health and rights come first.\n2. For the health dangers of cutting (painful infections, bleeding, later problems), ask a health worker.\n3. To protect your child now, tell a health worker, the police (991), or the women's affairs office.\n4. Free legal advice: Adigrat University.",
    "source": ""
   },
   {

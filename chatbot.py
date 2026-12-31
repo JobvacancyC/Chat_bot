@@ -6,6 +6,13 @@ from pathlib import Path
 DATA = Path(__file__).parent / "data" / "intents.json"
 THRESHOLD = 0.22   # below this similarity the bot admits it did not understand
 
+# Crime takes priority: if a message reports a crime AND something else (for
+# example a headache), the matching crime topic is answered.
+CRIME_IDS = {"domestic_violence", "rape_medical", "rape_law", "marital_rape",
+             "child_abuse", "child_self", "forced_marriage", "physical_assault",
+             "threats", "female_genital_mutilation", "human_trafficking",
+             "sexual_harassment", "theft_robbery"}
+
 def _family(src, dst):
     """Map one Ge'ez consonant family (8 code points) onto another."""
     return {ord(src) + i: ord(dst) + i for i in range(8)}
@@ -28,6 +35,8 @@ STOP_WORDS = {
     # English question/filler words
     "what", "how", "do", "does", "did", "is", "are", "the", "a", "an", "to", "i", "me", "my",
     "can", "should", "would", "please", "tell", "about",
+    "and", "he", "she", "they", "it", "we", "with", "was", "were", "am", "at", "in", "on", "of",
+    "for", "you", "your", "night", "someone",
 }
 
 def features(text):
@@ -57,6 +66,9 @@ class Chatbot:
         # showing help.
         self._self_harm = cfg["self_harm_phrases_ti"] + cfg["self_harm_phrases_en"]
         self._danger    = cfg["danger_phrases_ti"]    + cfg["danger_phrases_en"]
+        # (crime reporting words, crime topics allowed to answer) — see classify()
+        self.crime_rules = [(r["words"], r["topics"]) for r in cfg["crime_rules"]]
+        self.family_words = cfg["family_words"]
 
         # --- load intents and build TF-IDF vectors ---
         self.sources = data["sources"]
@@ -80,6 +92,21 @@ class Chatbot:
             score = sum(w * v.get(f, 0.0) for f, w in q.items())
             best[label] = max(score, best.get(label, 0.0))
         label = max(best, key=best.get)
+        clean = normalize(text)
+        if label == "physical_assault" and any(normalize(w) in clean for w in self.family_words):
+            label = "domestic_violence"
+        if label not in CRIME_IDS and label != "supporting_other":
+            for words, topics in self.crime_rules:
+                found = [k for k in topics if k in best and k in self.intents]
+                if found and any(normalize(w) in clean for w in words):
+                    top = max(found, key=best.get)
+                    # A crime message that names a husband or family context
+                    # is domestic violence rather than generic assault.
+                    if "domestic_violence" in found and any(
+                            normalize(w) in clean for w in self.family_words):
+                        top = "domestic_violence"
+                    # The word list already shows a crime, so report a passing score.
+                    return top, max(best[top], THRESHOLD)
         return label, best[label]
 
     def urgent(self, text):
@@ -99,7 +126,9 @@ class Chatbot:
             label = "child_abuse"
         if score < THRESHOLD or label == "unknown":
             return {"intent": "unknown", "urgent": False, "text": self.fallback[lang], "sources": []}
-        intent = self.intents[label]
+        intent = self.intents.get(label)
+        if intent is None:
+            return {"intent": "unknown", "urgent": False, "text": self.fallback[lang], "sources": []}
         sources = [self.sources[k] for k in intent["source"].split(",") if k]
         return {"intent": label, "urgent": False, "text": intent["answer_" + lang],
                 "sources": sources, "score": round(score, 2)}

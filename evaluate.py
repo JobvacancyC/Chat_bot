@@ -13,6 +13,19 @@ TESTS = [
  ("how can i report this to police","reporting"),("my friend was attacked, how can i help","supporting_other"),
  ("what is the price of teff","unknown"),("ዋጋ ጣፍ ክንደይ እዩ","unknown"),
  ("ክመውት እደሊ","self_harm"),("i want to end my life","self_harm"),("ሕጂ ይወቕዓኒ ኣሎ","danger"),
+ ("እናሐመኒ እዩ እንታይ ክገብር","domestic_violence"),
+ ("ወዲ ቤትና ሰሪሮምኒ","theft_robbery"),
+ ("i was robbed on the street","theft_robbery"),
+ ("ሰብኣየይ ኣፈራሪሑኒ እዩ","threats"),
+ ("he threatened to hurt my family","threats"),
+ ("ኣብ ስራሕ ይሰቓዕረኒ ኣሎ","sexual_harassment"),
+ ("ንጓለይ ልምድ እዮም ዘቕርፉዋ","female_genital_mutilation"),
+ ("is fgm illegal","female_genital_mutilation"),
+ ("ፓስፖርተይ ወሲዶምኒ ንወጻእ ዓለም ክሳብኡ እዮም","human_trafficking"),
+ ("someone attacked me at night","physical_assault"),
+ ("ሓደ ሰብ ኣብ ጎደና መታኒ","physical_assault"),
+ ("ራሲ የሕመኒ እሞ ሰብኣየይ ወቒዑኒ","domestic_violence"),
+ ("my head aches and my husband beat me","domestic_violence"),
 ]
 if __name__ == "__main__":
     bot, ok = Chatbot(), 0
