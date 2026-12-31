@@ -41,7 +41,7 @@
    "what should i do", "what can i do"
   ],
   "health_rules": [
-   {"words": ["ራሲ", "ራሰይ", "ሕማም ርእሲ", "ርእሰይ ይሓመኒ", "ርእሰይ ብርቱዕ", "headache", "head hurts"], "topic": "physical_health"},
+   {"words": ["ራሲ", "ራሰይ", "ሕማም ርእሲ", "ርእሰይ ይሓመኒ", "ርእሰይ ብርቱዕ", "ሰዓል", "ዓሶ", "ረስኒ", "ውጽኣት", "headache", "head hurts", "cough", "malaria", "fever", "diarrhoea", "diarrhea"], "topic": "physical_health"},
    {"words": ["ሓዘን", "ሓዚነ", "feel sad", "depressed"], "topic": "sadness"},
    {"words": ["ጭንቀት", "እጭነቕ", "anxious"], "topic": "anxiety"},
    {"words": ["ድቃስ", "sleep"], "topic": "sleep"}
@@ -222,7 +222,23 @@
     "ስልሒተይ የሕመኒ",
     "ኣካለይ ብሓይሊ ይሓመኒ",
     "ደረቐይ ይሓመኒ",
-    "ብሕመም ተሰናንኩ"
+    "ብሕመም ተሰናንኩ",
+    "ሕማም ርእሲ",
+    "ርእሰይ የሕመኒ",
+    "ርእሰይ ብርቱዕ ይወግኣኒ",
+    "ራሰይ የሕመኒ",
+    "ሰዓል",
+    "ሰዓል ኣለኒ",
+    "ንነዊሕ ግዜ ይስዕል ኣለኹ",
+    "ዓሶ",
+    "ዓሶ ሒዙኒ",
+    "ረስንን ምንቅጥቃጥን ኣለኒ",
+    "ረስኒ",
+    "ሰውነተይ ይሙቕ ኣሎ",
+    "ረስኒ ኣለኒ",
+    "ውጽኣት",
+    "ከብደይ የውጽኣኒ ኣሎ",
+    "ቆልዓይ ውጽኣት ሒዝዎ"
    ],
    "examples_en": [
     "i have a headache",
@@ -230,10 +246,87 @@
     "my stomach aches",
     "i have body pain",
     "i feel physically sick",
-    "i feel pain all over my body"
+    "i feel pain all over my body",
+    "i have a bad headache",
+    "cough",
+    "i have a cough",
+    "coughing for weeks",
+    "malaria",
+    "i think i have malaria",
+    "fever with chills",
+    "fever",
+    "i have a high temperature",
+    "my body is hot",
+    "diarrhoea",
+    "i have diarrhea",
+    "my child has watery stool"
    ],
    "answer_ti": "ሕመሚ ኣካል ብዙሕ ግዜ ብርኪ ምውቕ ስንፍስፍ ይሕግዝ።\n• ማይ ስተዩ እንተዘይጠጠምኹም ተዓርፉ፤ ቀስ ኢልኩም ትንፋስ ውሰዱ።\n• ሕመሚ ልዕሊ ክልተ መዓልት እንተቐጺሉ፣ ኣዝዮ እንተዝጠንከረ፣ ርእስ ምስዝሓመምኩም ወይ ተሪርኩም እንተረኣይኩም ናብ ዝቐረበ ጥዕና ትካል ኪዱ።\n• ሕመሚ ኣካል ድሕሪ ዓመጽ ወይ ምውቃዕ እንተጀሚሩ እሞ ብቕልጡፍ ናብ ጥዕና ትካል ኪዱ፤ እቲ ሕክምና ንዓኻትኩምን ንሕጋዊ ሓገዝኩምን ኣገዳሲ እዩ።\nህጹጽ እንተኾይኑ 991 ደውሉ።",
    "answer_en": "Body pain often improves with rest and drinking enough water.\n• Rest if you can, and breathe slowly and calmly.\n• Go to a health facility if the pain lasts more than two days, becomes severe, comes with vomiting, or you feel weaker.\n• If the pain started after violence or a beating, go to a health facility quickly; the care matters both for your health and for any legal help you may seek.\nIf it is urgent, call 991.",
+   "source": ""
+  },
+  {
+   "id": "panic_attack",
+   "examples_ti": [
+    "ብሃንደበት ትንፋስ ይሓጽረኒ",
+    "ልበይ ብድንገት ይሃርምን ዝሞት ይመስለኒን",
+    "ራዕዲ ይመጸኒ"
+   ],
+   "examples_en": [
+    "i have panic attacks",
+    "suddenly i cannot breathe",
+    "panic attack"
+   ],
+   "answer_ti": "ብሃንደበት ትንፋስ ምሕጻርን ራዕድን ናይ ፍርሒ መጥቃዕቲ ክኸውን ይኽእል። ቀስ ኢልኩም ተንፍሱ፣ ኮፍ በሉ። ካልእ ሕማም ከይኮን ናብ ጥዕና ትካል ኪዱ። ናይ ኣፍልቢ ቃንዛ እንተሃልዩ ብቕልጡፍ ኪዱ።",
+   "answer_en": "Sudden breathlessness and shaking can be a panic attack. Sit down and breathe slowly. See a health worker to rule out other illness. Go quickly if you have chest pain.",
+   "source": ""
+  },
+  {
+   "id": "grief",
+   "examples_ti": [
+    "ዝፈትዎ ሰብ ሞይቱኒ",
+    "ኣደይ ካብ ትሞት ሓዘነይ ኣይወጸን",
+    "ሞት ቤተሰብ"
+   ],
+   "examples_en": [
+    "someone i love died",
+    "i am grieving",
+    "i lost my family member"
+   ],
+   "answer_ti": "ብሞት ዝፈትውዎ ሰብ ምሕዛን ባህርያዊ እዩ። ምስ ቤተሰብን ማሕበረሰብን ኩኑ። ሓዘን ንነዊሕ ግዜ መዓልታዊ ህይወትኩም እንተኸልኪሉ ናብ ኣማኻሪ ወይ ጥዕና ትካል ኪዱ።",
+   "answer_en": "Grief after losing someone is natural. Stay close to family and community. If it stops daily life for a long time, see a counsellor or health worker.",
+   "source": ""
+  },
+  {
+   "id": "postpartum_depression",
+   "examples_ti": [
+    "ድሕሪ ወሊድ ሓዘን ይስምዓኒ",
+    "ህጻነይ ካብ ዝውለድ ደስ ኣይብለንን",
+    "ናይ ሕርሲ ድብርት"
+   ],
+   "examples_en": [
+    "i feel sad after giving birth",
+    "postpartum depression",
+    "i cannot bond with my baby"
+   ],
+   "answer_ti": "ድሕሪ ወሊድ ድብርት ሕማም እዩ፣ ሕክምና ድማ ኣለዎ፤ ሕማቕ ኣደ ማለት ኣይኮነን። ናብ ጥዕና ትካል ኪዱ። ንርእስኹም ወይ ንህጻን ናይ ምጉዳእ ሓሳብ እንተመጺኡ ብቕጽበት ሓገዝ ሕተቱ፤ 907 ደውሉ።",
+   "answer_en": "Depression after birth is an illness that can be treated. It does not make you a bad mother. See a health worker. If you have thoughts of harming yourself or the baby, get help now: call 907.",
+   "source": ""
+  },
+  {
+   "id": "substance_use",
+   "examples_ti": [
+    "መስተ ብዙሕ እሰቲ ኣለኹ",
+    "ጫት ከቋርጽ ኣይከኣልኩን",
+    "ሱስ ኣለኒ"
+   ],
+   "examples_en": [
+    "i drink too much",
+    "i cannot stop chewing khat",
+    "i have an addiction"
+   ],
+   "answer_ti": "መስተ ወይ ካልእ ሱስ ምቁጽጻር ምስኣን ሓገዝ ዘድልዮ ጸገም እዩ። ናብ ጥዕና ትካል ኪዱ። ብዙሕ ዝሰትዩ እንተኾይንኩም ብሃንደበት ምቁራጽ ሓደገኛ ክኸውን ስለዝኽእል ቅድሚ ምቁራጽኩም ሓኪም ኣማኽሩ።",
+   "answer_en": "Losing control of alcohol or other substances is a problem that deserves help. Visit a health facility. If you drink heavily, stopping suddenly can be dangerous, so talk to a doctor first.",
    "source": ""
   },
   {
@@ -484,7 +577,10 @@
     "ደቂነኒ",
     "ሓደ ሰብ ኣብ ጎደና መታኒ",
     "ተደቒቐ እየ",
-    "ኣጥቂዖምኒ"
+    "ኣጥቂዖምኒ",
+    "ጎረቤተይ ኣጥቂዑኒ",
+    "ሓደ ሰብ ብበትሪ ሃሪሙኒ",
+    "መጥቃዕቲ ኣካላት"
    ],
    "examples_en": [
     "i was beaten by strangers",
@@ -493,11 +589,14 @@
     "assault by a neighbour",
     "a man beat me outside",
     "he beat me",
-    "they beat me in the street"
+    "they beat me in the street",
+    "a neighbour attacked me",
+    "someone injured me",
+    "physical assault"
    ],
-   "answer_ti": "ጉድኣት ምስዝሃለኩም ደሓን ኮኑ።\n• ጉድኣት እንተሃልዩ ብቕልጡፍ ናብ ጥዕና ትካል ኪዱ፤ ወረቐት ሕክምና ሓዙ።\n• ንፖሊስ (991) ኣመልክቱ፤ ቀዳማይ ቀጺሉ ዝኾነ ጽሓፉ፣ ዝረአዩ መሰኻኽር ስም ጸሓፉ።\n• ነጻ ሕጋዊ ምኽሪ፦ ዩኒቨርሲቲ ዓዲግራት።\nንሓደጋ እንተሃልዩ ንሓደ ሰብ ንገሩ፤ ብቕልጡፍ ደገፍ ንሕተቱ 6244።",
-   "answer_en": "I am sorry this happened to you.\n• If you are injured, go quickly to a health facility and keep the medical record.\n• Report to the police (991); write down what happened and the names of any witnesses.\n• Free legal advice: Adigrat University.\nIf you are still in danger, tell someone now and call 6244 for support.",
-   "source": ""
+   "answer_ti": "ንሰብ ምውቃዕን ምጉዳእን ገበን እዩ (ሕጊ ገበን ዓንቀጽ 555፣ 556፣ 560)። ጉድኣት እንተሃልዩ ብቕልጡፍ ናብ ጥዕና ትካል ኪዱ፤ ወረቐት ሕክምና ሓዙ፤ ንፖሊስ (991) ኣመልክቱ። ዝረአዩ መሰኻኽር ስም ጸሓፉ። ነጻ ሕጋዊ ምኽሪ፦ ዩኒቨርሲቲ ዓዲግራት።",
+   "answer_en": "Hitting or injuring a person is a crime (Criminal Code Articles 555, 556 and 560). If you are injured, go quickly to a health facility and keep the medical record, then report to the police (991). Write down the names of any witnesses. Free legal advice: Adigrat University.",
+   "source": "code"
   },
   {
    "id": "threats",
@@ -505,18 +604,23 @@
     "ኣፈራሪሑኒ",
     "ይዓወጠኒ እዩ",
     "ብኣፈራሪሕ ይነግረኒ ኣሎ",
-    "ክጥፍአኒ ዛሪ እዩ በለኒ"
+    "ክጥፍአኒ ዛሪ እዩ በለኒ",
+    "ክቐትለካ እየ ኢሉ ኣፈራሪሑኒ",
+    "ብስልኪ ምፍርራሕ ይመጸኒ",
+    "ምፍርራሕ"
    ],
    "examples_en": [
     "he threatens me",
     "they threatened to hurt my family",
     "someone is threatening me",
     "i keep receiving threats",
-    "threats and intimidation law"
+    "threats and intimidation law",
+    "i receive threatening messages",
+    "intimidation"
    ],
-   "answer_ti": "ምኽትልን ምስዓርን ብሕጊ ገበን እዩ።\n• ብዝኾነ ግዜ እቲ ዝተዓወጠኹም ነገር ጸሓፉ (መዓልቲ፣ ሰዓት፣ ቃላት፣ ካብ ዝሓለፈ ሰብ ስም)፤ መልእኽቲ እንተሃልዩ ሓዙ።\n• ንሓደ ዝእትእንዎ ሰብ ንገሩ።\n• ኣብ ገዛ ብዛዕባ እንተዝሓልዩ ንፖሊስ (991) ኣመልክቱ።\n• ንጠበቓ ሕተቱ፦ ነጻ ሕጋዊ ሓገዝ ዩኒቨርሲቲ ዓዲግራት።",
-   "answer_en": "Threatening and intimidating someone is a crime.\n• Write down each time you are threatened (date, time, words, who said it); keep any messages.\n• Tell a person you trust.\n• If the threats continue at home, report to the police (991).\n• Ask a lawyer: Adigrat University offers free legal aid.",
-   "source": ""
+   "answer_ti": "ምፍርራሕ ገበን እዩ (ዓንቀጽ 580)። መልእኽቲ ኣይትደምስሱ፣ ዕለትን መሰኻኽርን ጽሓፉ፣ ንፖሊስ ኣመልክቱ። ሕጂ ሓደጋ እንተሃልዩ 991 ደውሉ። ነጻ ሕጋዊ ምኽሪ፦ ዩኒቨርሲቲ ዓዲግራት።",
+   "answer_en": "Threatening someone is a crime (Criminal Code Article 580). Keep the messages, note dates and witnesses, and report to the police. If you are in danger now, call 991. Free legal advice: Adigrat University.",
+   "source": "code"
   },
   {
    "id": "theft_robbery",
@@ -525,17 +629,22 @@
     "ሰርሐኒ እዮም",
     "ተሳቐዐኒ",
     "ኣብ ጎደና ደቂኑኒ",
-    "ንቤትና ሰሪቖም"
+    "ንቤትና ሰሪቖም",
+    "ንብረተይ ተሰሪቑ",
+    "ዘሚቶምኒ",
+    "ስርቂ"
    ],
    "examples_en": [
     "i was robbed on the street",
     "someone stole my phone",
     "they broke into our house",
     "robbery report",
-    "theft at home"
+    "theft at home",
+    "my phone was stolen",
+    "theft"
    ],
-   "answer_ti": "ብዛዕባ ዝወረደኹም ይስምዓኒ።\n1. ሓደጋ እንተሃልዩ ኣብ ስጉምጓም ኮኑ፤ ፖሊስ 991።\n2. እቲ ዝጠፍኣ ነገር ብዝግባር ጸሓፉ (ንኣብነት ስልኪ፣ ኣቃውማ)።\n3. ቀረባ ብቐረባ ግዜ ናብ ዝቐረበ ፖሊስ ጣብያ ኪዱ፤ ቁጽሪ ክሲ ሕተቱን ሓዙን።\n4. ጠበቓ ነጻ እንተዘይኮይኑ ንዩኒቨርሲቲ ዓዲግራት ነጻ ሕጋዊ ሓገዝ ሕተቱ።",
-   "answer_en": "I am sorry this happened to you.\n1. If you are in danger, stay safe first; police 991.\n2. Write down exactly what was lost (for example phone, money) and when.\n3. Go to the nearest police station soon; ask for and keep the case number.\n4. If you cannot afford a lawyer, ask Adigrat University for free legal aid.",
+   "answer_ti": "ስርቅን ዘረፋን ገበን እዩ። ብቕልጡፍ ንፖሊስ (991) ኣመልክቱ፤ ዝጠፍኣ ንብረት፣ ዕለት፣ ቦታ ጽሓፉ። ስልኪ እንተኾይኑ ሲም ካርድኩም ኣዕጽዉ፤ ቁጽሪ ክሲ ሕተቱን ሓዙን። ጠበቓ ነጻ እንተዘይኮይኑ ንዩኒቨርሲቲ ዓዲግራት ነጻ ሕጋዊ ሓገዝ ሕተቱ።",
+   "answer_en": "Theft and robbery are crimes. Report to the police quickly (991) and list what was taken, the date and the place. If it was a phone, block your SIM card. Ask for and keep the case number. If you cannot afford a lawyer, ask Adigrat University for free legal aid.",
    "source": ""
   },
   {
@@ -544,17 +653,23 @@
     "ኣብ ስራሕ ይሰቓዕረኒ ኣሎ",
     "ዝሕማቕ ቃላት ይብለኒ ኣሎ",
     "ኣብ ቤት ትምህርቲ ይንከለኒ ኣሎ",
-    "ሰብ ስራሕ ብጾታ ይሳዕረኒ ኣሎ"
+    "ሰብ ስራሕ ብጾታ ይሳዕረኒ ኣሎ",
+    "ኣብ ስራሕ ሓላፊየይ ይትንክፈኒ",
+    "ጾታዊ ትንኮሳ",
+    "ኣብ ትምህርቲ ብቃላት ይትንኩሱኒ"
    ],
    "examples_en": [
     "i am being harassed at work",
     "my boss makes unwanted comments",
     "sexual harassment law",
     "a coworker keeps touching me",
-    "harassment at school"
+    "harassment at school",
+    "sexual harassment",
+    "my boss touches me",
+    "a man keeps harassing me"
    ],
-   "answer_ti": "ዝኾነ ሰብ ብሕጊ ኣይትግበርሲ ግዳይ ክኸውን ኣይክእልን፤ ንሕይወትኩም ምስራሕ ብሕጊ ዝተኸልከለ እዩ።\n1. እቲ ዝኾነ ኮይኑ ሕጂ፧ ብዝኾነ መገዲ ጸሓፉ (መዓልቲ፣ ቃላት፣ ዝርከባ መልእኽቲ)።\n2. ንሹማዓሚር ስራሕኩም ወይ ንመምህር ሕተቱ፤ ኣይተረድእን እንተበሃለ ንናይ ደቂ ኣንስትዮ ጉዳይ ቤት ጽሕፈት ኣመልክቱ።\n3. እቲ ዝሰቓዕረኩም ሰብ ንዕቡኩም ኣይትጽሕፉን ብውልቑ ምስ ዝርከብ ኮነ ምስ ንሓደ ሰብ ኪኸውን ኣይትግበሩን።\n4. ደገፍ ንሕተቱ፦ 6244፤ ነጻ ሕጋዊ ሓገዝ ዩኒቨርሲቲ ዓዲግራት።",
-   "answer_en": "No one is allowed to make you a target of sexual talk or touching; it is forbidden by law.\n1. Write down every incident now (date, words, any saved messages).\n2. Tell your supervisor, teacher, or the women's affairs office if nothing changes.\n3. Do not stay alone with the person who harasses you.\n4. Support: call 6244; free legal aid is available at Adigrat University.",
+   "answer_ti": "ጾታዊ ትንኮሳ ናትኩም ጌጋ ኣይኮነን። ዕለት፣ ቦታ፣ መልእኽትን መሰኻኽርን ጽሓፉ። ንትካልኩም ሓላፊ፣ ንናይ ደቂ ኣንስትዮ ጉዳይ ቤት ጽሕፈት ወይ ፖሊስ ኣመልክቱ፤ ነጻ ሕጋዊ ምኽሪ ሕተቱ (ዩኒቨርሲቲ ዓዲግራት)። ደገፍ፦ 6244።",
+   "answer_en": "Sexual harassment is not your fault. Record dates, places, messages and witnesses. Report to your institution, the women's affairs office or the police, and ask for free legal advice (Adigrat University). Support: 6244.",
    "source": ""
   },
   {
@@ -563,17 +678,22 @@
     "ንወጻእ ዓለም ክሳብኡ እዮም ዘብዝዑኒ",
     "ፓስፖርተይ ወሲዶምኒ ኣሎ",
     "ብግዲ ክሰርሑ ኣለዎም",
-    "ንስኻትኩም ኣብ ወጻእ ዓለም ክሸጡኩም እዮም"
+    "ንስኻትኩም ኣብ ወጻእ ዓለም ክሸጡኩም እዮም",
+    "ስራሕ ኣሎ ኢሎም ኣታሊሎም ወሲዶምኒ",
+    "ዘይሕጋዊ ምስግጋር ሰባት",
+    "ፓስፖርተይ ወሲዶምለይ ክወጽእ ኣይክእልን"
    ],
    "examples_en": [
     "they took my passport to send me abroad",
     "i am being forced to work abroad",
     "someone promised me a job abroad and took my documents",
     "human trafficking",
-    "forced labour abroad"
+    "forced labour abroad",
+    "they took my passport and force me to work",
+    "a broker sold me"
    ],
-   "answer_ti": "ነገር ብዘይ ሕጋዊ ውዕዊ ሰዓብቲ ሰባት ኣብ ወጻእ ዓለም ምስጉም ገበን እዩ፤ ነጻ ኮንኩም ንዓኹም እዩ።\n1. ተረፊሕ ተዛረብቲ ሰባት ኣይትእለዩን፤ ኣርእሲ ኣይትኹኑ።\n2. መንቐላኻታትኹምን ፓስፖርትኹምን ንዓኻትኩም ኣይህቡን፤ ኣብ ኢድኹም ጸንዑዎ።\n3. ነጻ ኮነኩም ምስካትኩም ሓልዎ፤ ንሓደ ዝእትእንዎ ሰብን ንፖሊስ (991)ን ንገሩ።\n4. ንሓደ ስዒቡ ተዛረቡ፤ ኣብ ዝቐረበ ወይ ቤት ጽሕፈት ደቂ ኣንስትዮ ሕተቱ።",
-   "answer_en": "Moving or selling people abroad through lies or force is a crime; you have the right to be free.\n1. Do not be ashamed; this is not your fault.\n2. Never hand your passport or documents to the recruiters; keep them yourself.\n3. Tell someone you trust and the police (991) as soon as you are free.\n4. Seek help from a trusted person, a nearby health facility, or the women's affairs office.",
+   "answer_ti": "ንሰብ ብምትላል ወይ ብምግዳድ ንብዝበዛ ምውሳድ ብኣዋጅ 1178/2020 ገበን እዩ። ውሑስ እንተኾይኑ ንፖሊስ (991) ወይ ንእትኣምንዎ ሰብ ንገሩ። ናትኩም ጌጋ ኣይኮነን። ፓስፖርትኹምን መንቐላኻታትኹምን ኣብ ኢድኹም ጸንዑዎ።",
+   "answer_en": "Taking a person by deception or force to exploit them is a crime under Proclamation 1178/2020. If it is safe, tell the police (991) or someone you trust. It is not your fault. Keep your passport and documents in your own hands.",
    "source": ""
   },
   {
@@ -582,18 +702,24 @@
     "ንጓለይ ልምድ እዮም ዘቕርፉዋ",
     "ልምድ ሕጊ",
     "ንወላዲተይ ልምድ ክገብሩዋ ኢሎም",
-    "ልምድ ጉድኣት እዩ ዶ"
+    "ልምድ ጉድኣት እዩ ዶ",
+    "ንጓለይ ከኽንሽብዋ እዮም",
+    "ክንሸባ ደቂ ኣንስትዮ",
+    "ምኽንሻብ"
    ],
    "examples_en": [
     "they want to cut my daughter",
     "female genital mutilation law",
     "is fgm illegal",
     "circumcision of girls",
-    "cutting ceremony for my child"
+    "cutting ceremony for my child",
+    "female genital mutilation",
+    "they want to circumcise my daughter",
+    "female circumcision"
    ],
-   "answer_ti": "ልምድ ጓልቲ ብሕጊ ገበን ኢትዮጵያ ተኸልኪሉ እዩ፤ ጉድኣትን ሕማቕታትን እዩ ዚስዕብ።\n1. ነዚ ዝቕርፍ ነገር ንሕክምና ኣይትጥቀሙ፤ ንደሕንነት ጓልኩም ኣይተረድእን።\n2. ንናይ ጥዕና ሓደጋታት ልምድ (ሕማቕ ሕክምና፣ ደም ምፈላል፣ ሕማቕ ውልቀ ጾታ) ንሓኪም ሕተቱ።\n3. ሕጂ ንውላደይ ንምክልኻል ምስ ተረድእኩም፦ ንሹማዓሚር ጥዕና፣ ንፖሊስ (991)፣ ወይ ንቤት ጽሕፈት ደቂ ኣንስትዮ ጉዳይ ኣመልክቱ።\n4. ነጻ ሕጋዊ ምኽሪ፦ ዩኒቨርሲቲ ዓዲግራት።",
-   "answer_en": "Female genital cutting is forbidden by Ethiopian law and causes lasting harm.\n1. Do not agree to the cutting; your daughter's health and rights come first.\n2. For the health dangers of cutting (painful infections, bleeding, later problems), ask a health worker.\n3. To protect your child now, tell a health worker, the police (991), or the women's affairs office.\n4. Free legal advice: Adigrat University.",
-   "source": ""
+   "answer_ti": "ክንሸባ ደቂ ኣንስትዮ ጉድኣት ዘለዎ ገበን እዩ (ዓንቀጽ 565፣ 566)። ንቆልዓ ንምሕላው ቅድሚ ምፍጻሙ ንፖሊስ (991)፣ ናይ ደቂ ኣንስትዮ ጉዳይ ቤት ጽሕፈት ወይ ጥዕና ሰራሕተኛ ንገሩ። ነጻ ሕጋዊ ምኽሪ፦ ዩኒቨርሲቲ ዓዲግራት።",
+   "answer_en": "Female genital mutilation is harmful and a crime (Criminal Code Articles 565 and 566). To protect the child, tell the police (991), the women's affairs office or a health worker before it happens. Free legal advice: Adigrat University.",
+   "source": "code"
   },
   {
    "id": "unknown",
