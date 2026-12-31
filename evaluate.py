@@ -26,6 +26,9 @@ TESTS = [
  ("ሓደ ሰብ ኣብ ጎደና መታኒ","physical_assault"),
  ("ራሲ የሕመኒ","physical_health"),
  ("i have a headache","physical_health"),
+ ("ሓዘን ይስምዓኒ እሞ ድቃስ የብለይን","sadness+sleep"),
+ ("ብጉንፋ ተሰናንኩ","general_health"),
+ ("ብታይፎይድ ተሰናንኩ","general_health"),
  ("ራሲ የሕመኒ እሞ ሰብኣየይ ወቒዑኒ","domestic_violence"),
  ("my head aches and my husband beat me","domestic_violence"),
 ]

@@ -36,6 +36,27 @@
    "ሰብኣይ", "ሰብኣየይ", "በዓል ቤት", "በዓል ቤተይ", "ዓርከይ", "ባዕለ", "ሓዳር", "ኣብ ገዛ",
    "husband", "wife", "partner", "spouse", "marriage"
   ],
+  "filler_phrases": [
+   "እንታይ ክገብር", "እንታይ ይገብር", "እንታይ ትመኽሩኒ", "ከመይ ክገብር",
+   "what should i do", "what can i do"
+  ],
+  "health_rules": [
+   {"words": ["ራሲ", "ራሰይ", "ሕማም ርእሲ", "ርእሰይ ይሓመኒ", "ርእሰይ ብርቱዕ", "headache", "head hurts"], "topic": "physical_health"},
+   {"words": ["ሓዘን", "ሓዚነ", "feel sad", "depressed"], "topic": "sadness"},
+   {"words": ["ጭንቀት", "እጭነቕ", "anxious"], "topic": "anxiety"},
+   {"words": ["ድቃስ", "sleep"], "topic": "sleep"}
+  ],
+  "pain_words": [
+   "የሕመኒ", "የሐመኒ", "ይሕመኒ", "ይሐመኒ", "ቃንዛ", "ሓሚመ", "ሕማም", "pain", "hurts", "i am sick",
+   "ታይፎይድ", "ታይፈስ", "ሽኮርያ", "ደም ብዝሒ", "ኩሊት", "መንሽሮ", "ኣዝማ", "ዓባይ ሰዓል", "ጉንፋ", "ከብደይ", "ስኒይ",
+   "ዓይነይ", "እዝነይ", "ጎሮሮይ", "ሕቆይ", "ቆርበተይ", "ተምላስ", "typhoid", "typhus", "diabetes",
+   "blood pressure", "kidney", "cancer", "asthma", "tuberculosis", "hiv", "flu", "stomach",
+   "toothache", "vomiting", "rash", "injury", "malaria", "fever", "cough", "ሰዓል", "ዓሶ", "ረስኒ", "ውጽኣት", "diarrh"
+  ],
+  "general_health": {
+   "ti": "እዚ መተግበሪ ንስነ-ኣእምሮኣዊ ጥዕናን ሕጋዊ ሓገዝን ጥራይ እዩ። ዝኾነ ኣካላዊ ሕማም ወይ ዘይምቾት እንተጋጠመኩም በጃኹም ናብ ዝቐረበ ጥዕና ጣብያ ኪዱ። ብርቱዕ እንተኾይኑ ብቕጽበት ኪዱ ወይ 907 ደውሉ።",
+   "en": "This app covers mental health and legal support only. If you have any physical discomfort, please go to the nearest health center. If it is severe, go immediately or call 907."
+  },
   "crisis": {
    "self_harm": {
     "ti": "ከምዚ ይስምዓኩም ስለዘሎ ኣዝዩ ይስምዓኒ። ደሓን ክትኮኑን ክትነብሩን እደሊ።\nሕጂ፦\n• በይንኹም ኣይትኹኑ፤ ንእትኣምንዎ ሰብ ደውሉ ወይ ኪዱ።\n• ናብ ዝቐረበ ሆስፒታል ወይ ጥዕና ጣብያ ኪዱ።\n• ኣምቡላንስ 907፤ ደገፍ 6244 (ንጉሆ 2:00 – 11:30 ድ.ቀ)።\nሕጂ ንሓደ ሰብ ንገሩ።",
