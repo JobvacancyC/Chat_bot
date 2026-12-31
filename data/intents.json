@@ -193,6 +193,29 @@
    "source": ""
   },
   {
+   "id": "physical_health",
+   "examples_ti": [
+    "ራሲ የሕመኒ",
+    "ራሲ የሓመኒ",
+    "ራሲ ብሓይሊ ይሓመኒ",
+    "ስልሒተይ የሕመኒ",
+    "ኣካለይ ብሓይሊ ይሓመኒ",
+    "ደረቐይ ይሓመኒ",
+    "ብሕመም ተሰናንኩ"
+   ],
+   "examples_en": [
+    "i have a headache",
+    "my head hurts",
+    "my stomach aches",
+    "i have body pain",
+    "i feel physically sick",
+    "i feel pain all over my body"
+   ],
+   "answer_ti": "ሕመሚ ኣካል ብዙሕ ግዜ ብርኪ ምውቕ ስንፍስፍ ይሕግዝ።\n• ማይ ስተዩ እንተዘይጠጠምኹም ተዓርፉ፤ ቀስ ኢልኩም ትንፋስ ውሰዱ።\n• ሕመሚ ልዕሊ ክልተ መዓልት እንተቐጺሉ፣ ኣዝዮ እንተዝጠንከረ፣ ርእስ ምስዝሓመምኩም ወይ ተሪርኩም እንተረኣይኩም ናብ ዝቐረበ ጥዕና ትካል ኪዱ።\n• ሕመሚ ኣካል ድሕሪ ዓመጽ ወይ ምውቃዕ እንተጀሚሩ እሞ ብቕልጡፍ ናብ ጥዕና ትካል ኪዱ፤ እቲ ሕክምና ንዓኻትኩምን ንሕጋዊ ሓገዝኩምን ኣገዳሲ እዩ።\nህጹጽ እንተኾይኑ 991 ደውሉ።",
+   "answer_en": "Body pain often improves with rest and drinking enough water.\n• Rest if you can, and breathe slowly and calmly.\n• Go to a health facility if the pain lasts more than two days, becomes severe, comes with vomiting, or you feel weaker.\n• If the pain started after violence or a beating, go to a health facility quickly; the care matters both for your health and for any legal help you may seek.\nIf it is urgent, call 991.",
+   "source": ""
+  },
+  {
    "id": "stigma_shame",
    "examples_ti": [
     "ሓፊረ",

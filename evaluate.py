@@ -24,6 +24,8 @@ TESTS = [
  ("ፓስፖርተይ ወሲዶምኒ ንወጻእ ዓለም ክሳብኡ እዮም","human_trafficking"),
  ("someone attacked me at night","physical_assault"),
  ("ሓደ ሰብ ኣብ ጎደና መታኒ","physical_assault"),
+ ("ራሲ የሕመኒ","physical_health"),
+ ("i have a headache","physical_health"),
  ("ራሲ የሕመኒ እሞ ሰብኣየይ ወቒዑኒ","domestic_violence"),
  ("my head aches and my husband beat me","domestic_violence"),
 ]
